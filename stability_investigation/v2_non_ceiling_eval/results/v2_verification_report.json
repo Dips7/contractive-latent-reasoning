@@ -1,0 +1,98 @@
+{
+  "parity": {
+    "max_rand_auc_diff": 0.0,
+    "max_rand_ap_diff": 1.1102230246251565e-16,
+    "max_real_auc_diff": 1.1102230246251565e-16,
+    "max_real_ap_diff": 1.1102230246251565e-16
+  },
+  "mixhop_stratified": {
+    "bottleneck_64": {
+      "k<=12": {
+        "n": 14400,
+        "auroc": 1.0,
+        "ap": 1.0,
+        "ece_10bin": 0.145096,
+        "unique_probs": 562
+      },
+      "k>12": {
+        "n": 9600,
+        "auroc": 0.5,
+        "ap": 0.5,
+        "ece_10bin": 0.212761,
+        "unique_probs": 10
+      }
+    },
+    "bottleneck_128": {
+      "k<=12": {
+        "n": 14400,
+        "auroc": 1.0,
+        "ap": 1.0,
+        "ece_10bin": 0.168847,
+        "unique_probs": 565
+      },
+      "k>12": {
+        "n": 14400,
+        "auroc": 0.5,
+        "ap": 0.5,
+        "ece_10bin": 0.165318,
+        "unique_probs": 10
+      }
+    }
+  },
+  "threshold_sweep": {
+    "bottleneck_64": {
+      "0.40": {
+        "multiscale_ba": 0.999306,
+        "baseline_ba": 0.817917,
+        "delta": 0.181389
+      },
+      "0.45": {
+        "multiscale_ba": 0.998889,
+        "baseline_ba": 0.812153,
+        "delta": 0.186736
+      },
+      "0.50": {
+        "multiscale_ba": 0.997847,
+        "baseline_ba": 0.802431,
+        "delta": 0.195416
+      },
+      "0.55": {
+        "multiscale_ba": 0.996597,
+        "baseline_ba": 0.788056,
+        "delta": 0.208541
+      },
+      "0.60": {
+        "multiscale_ba": 0.994653,
+        "baseline_ba": 0.770278,
+        "delta": 0.224375
+      }
+    },
+    "bottleneck_128": {
+      "0.40": {
+        "multiscale_ba": 0.958906,
+        "baseline_ba": 0.74974,
+        "delta": 0.209166
+      },
+      "0.45": {
+        "multiscale_ba": 0.949271,
+        "baseline_ba": 0.748646,
+        "delta": 0.200625
+      },
+      "0.50": {
+        "multiscale_ba": 0.938646,
+        "baseline_ba": 0.745625,
+        "delta": 0.193021
+      },
+      "0.55": {
+        "multiscale_ba": 0.925885,
+        "baseline_ba": 0.740156,
+        "delta": 0.185729
+      },
+      "0.60": {
+        "multiscale_ba": 0.91276,
+        "baseline_ba": 0.731615,
+        "delta": 0.181145
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "topology": "single_dag_128",
+  "num_graphs": 60,
+  "total_queries": 4320,
+  "bfs_err": 0,
+  "sup_err": 0
+}
